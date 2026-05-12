@@ -1,3 +1,28 @@
-html,body{
+@import './variables.less';
+@import './transitions.less';
+
+html, body {
   margin: 0;
+  background: @color-bg-deep;
+  color: @color-text-primary;
+  font-family: 'Noto Serif SC', 'Songti SC', 'Source Han Serif SC', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --bg-deep: @color-bg-deep;
+  --bg-elev-1: @color-bg-elev-1;
+  --bg-elev-2: @color-bg-elev-2;
+  --text-primary: @color-text-primary;
+  --text-secondary: @color-text-secondary;
+  --text-muted: @color-text-muted;
+  --accent-rose: @color-accent-rose;
+  --accent-rose-2: @color-accent-rose-2;
+  --accent-gold: @color-accent-gold;
+  --accent-aqua: @color-accent-aqua;
+}
+
+.db {
+  display: block;
 }

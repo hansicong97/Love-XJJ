@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm i:*)",
+      "Bash(npm run:*)",
+      "Bash(npm -v)",
+      "Bash(npx vue-cli-service:*)",
+      "Bash(npm install:*)"
+    ]
+  }
+}

@@ -1,13 +1,27 @@
 <template>
-  <router-view/>
+  <div id="app">
+    <router-view v-slot="{ Component, route }">
+      <transition name="fade" mode="out-in">
+        <component :is="Component" :key="route.path" />
+      </transition>
+    </router-view>
+    <!-- GlobalAudio placeholder, implemented in M6 -->
+    <GlobalAudio />
+  </div>
 </template>
 
+<script>
+import GlobalAudio from '@/components/GlobalAudio.vue'
+
+export default {
+  components: { GlobalAudio },
+}
+</script>
+
 <style lang="less">
+@import '@/assets/less/index.less';
+
 #app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
+  min-height: 100vh;
 }
 </style>

@@ -428,7 +428,9 @@
                 options.step(delta);
                 if (progress == 1) {
                     clearInterval(id);
-                    options.complete();
+                    if (typeof options.complete === 'function') {
+                        options.complete();
+                    }
                 }
             }, options.delay || 10);
         },

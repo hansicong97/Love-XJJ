@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1a1320"/><stop offset="100%" stop-color="#2a1438"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="260" font-family="sans-serif" font-size="36" fill="#ff7aa2" text-anchor="middle" font-weight="bold">m-012</text>
+  <text x="400" y="320" font-family="sans-serif" font-size="20" fill="#b8a8c4" text-anchor="middle">两周年·三亚</text>
+</svg>
